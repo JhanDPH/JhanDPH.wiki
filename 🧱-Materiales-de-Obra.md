@@ -34,6 +34,38 @@ Campo | Descripción
 Unidad | Und / m²
 Tipo | Bloque / Ladrillo
 
+## 2️⃣ Plomería
+### Tubería de acueducto
+
+ * Conexión central
+
+ * Instalación interna
+
+### Accesorios
+
+* Codos
+
+* Tees
+
+* Uniones
+
+* Válvulas
+
+## 3️⃣ Sanitaria
+### Tuberías
+
+* Alcantarillado
+
+* Sanitaria interna
+
+### Accesorios sanitarios
+
+* Codos
+
+* Tees
+
+* Trampas
+
 
 
 
