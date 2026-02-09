@@ -21,5 +21,21 @@ Campo | Descripción
 Unidad | m³
 Uso | Concreto estructural
 
+### Acero de refuerzo
+Campo | Descripción
+-- | --
+Unidad | kg
+Uso | Elementos estructurales
+Pérdida | 3–5%
+
+### Mampostería
+Campo | Descripción
+-- | --
+Unidad | Und / m²
+Tipo | Bloque / Ladrillo
+
+
+
+
 
 
