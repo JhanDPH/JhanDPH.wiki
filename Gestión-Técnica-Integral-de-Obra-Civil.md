@@ -2,7 +2,7 @@
 
 Esta wiki documenta de forma técnica y estructurada el manejo de materiales, maquinaria, herramientas, equipos, inventarios, cantidades de obra y rendimientos en proyectos de obra civil. Está organizada por especialidades constructivas y pensada como manual de obra + soporte para análisis de datos.
 
-* Objetivos
+# Objetivos
 
 * Controlar eficientemente los recursos de obra.
 
