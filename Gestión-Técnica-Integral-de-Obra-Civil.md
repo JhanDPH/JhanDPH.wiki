@@ -1,20 +1,20 @@
-## Home – Introducción.md
+## Home – Introducción
 
 Esta wiki documenta de forma técnica y estructurada el manejo de materiales, maquinaria, herramientas, equipos, inventarios, cantidades de obra y rendimientos en proyectos de obra civil. Está organizada por especialidades constructivas y pensada como manual de obra + soporte para análisis de datos.
 
-Objetivos
+* Objetivos
 
-Controlar eficientemente los recursos de obra.
+* Controlar eficientemente los recursos de obra.
 
-Reducir desperdicios y reprocesos.
+* Reducir desperdicios y reprocesos.
 
-Estandarizar rendimientos y consumos.
+* Estandarizar rendimientos y consumos.
 
-Servir como documentación técnica del proyecto.
+* Servir como documentación técnica del proyecto.
 
-Tipo de obra
+* Tipo de obra
 
-Edificación
+* Edificación
 
 Infraestructura vial
 
