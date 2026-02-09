@@ -4,21 +4,21 @@ Esta wiki documenta de forma técnica y estructurada el manejo de materiales, ma
 
 ****Objetivos
 
-* Controlar eficientemente los recursos de obra.
+1. Controlar eficientemente los recursos de obra.
 
-* Reducir desperdicios y reprocesos.
+2. Reducir desperdicios y reprocesos.
 
-* Estandarizar rendimientos y consumos.
+3. Estandarizar rendimientos y consumos.
 
-* Servir como documentación técnica del proyecto.
+4. Servir como documentación técnica del proyecto.
 
 ****Tipo de obra
 
-Edificación
+* Edificación
 
-Infraestructura vial
+* Infraestructura vial
 
-Obras complementarias
+* Obras complementarias
 
 ****Autor
 
