@@ -12,7 +12,7 @@ Esta wiki documenta de forma técnica y estructurada el manejo de materiales, ma
 
 * Servir como documentación técnica del proyecto.
 
-#Tipo de obra
+# Tipo de obra
 
 Edificación
 
@@ -20,6 +20,6 @@ Infraestructura vial
 
 Obras complementarias
 
-#Autor
+# Autor
 
 Jhan Daniel
