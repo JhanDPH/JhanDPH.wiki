@@ -3,3 +3,11 @@
 - Botas punta de acero 
 - Guantes
  - Chaleco reflectivo
+- Gafas
+- Tapa Oidos
+- Arnes
+- Linea de Vida
+-Enfermeria
+- Inspector de SST
+-Curso de alturas
+-Curso de trabajos confinados
