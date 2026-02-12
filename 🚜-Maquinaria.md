@@ -1,4 +1,4 @@
-Maquinaria | Uso principal
+**Maquinaria | Uso principal**
 -- | --
 Retroexcavadora | Excavación y cargue
 Pajarita | Transporte liviano
