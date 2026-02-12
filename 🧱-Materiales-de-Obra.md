@@ -67,6 +67,74 @@ Tipo | Bloque / Ladrillo
 * Trampas
 
 
+## 4️⃣ Cubierta
+
+Material | Tipo
+-- | --
+Largueros | Madera   / Metálicos
+Láminas | Fibrocemento
+
+## 5️⃣ Eléctrico
+
+Material | Uso
+-- | --
+Cable eléctrico | Alimentación
+Tubería eléctrica | Canalización
+Accesorios | Conectores
+Tomas y switches | Puntos eléctricos
+Cajas | Paso y registro
+
+## 6️⃣ Enchape
+
+Material | Uso
+-- | --
+Porcelanato | Pisos y muros
+Pega | Fijación
+Boquilla | Sellado
+Accesorios | Remates
+
+7️⃣ Obra Blanca
+
+### Cielo Raso
+•	Estructura
+•	Láminas
+•	Masilla
+•	Cinta
+•	Accesorios
+### Estuco y Pintura
+•	Pintura Tipo 1
+•	Estuco
+•	Graniplás
+
+
+8️⃣ Impermeabilización
+
+Material | Uso
+-- | --
+Impermeabilizante | Sellado
+Tela | Refuerzo
+Imprimante | Preparacion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
