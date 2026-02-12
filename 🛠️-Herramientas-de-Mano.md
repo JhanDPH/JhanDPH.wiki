@@ -1,4 +1,4 @@
-Herramienta | Uso
+**Herramienta | Uso**
 -- | --
 Pala | Excavación manual
 Pico | Suelo duro
